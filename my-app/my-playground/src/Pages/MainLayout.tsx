@@ -1,4 +1,4 @@
-import { Link } from 'react-router-dom'; // Optional: Use for internal routing
+import { Link, Outlet } from 'react-router-dom'; // Optional: Use for internal routing
 
 
 const Navbar = () => {
@@ -20,6 +20,7 @@ function MainLayout(){
     return (
         <div>
             <Navbar></Navbar>
+            <Outlet />
         </div>
     )
 }

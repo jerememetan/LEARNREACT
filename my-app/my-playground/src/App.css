@@ -3,8 +3,8 @@
   justify-content: space-between;
   align-items: center;
   padding: 1rem 2rem;
-  background-color: #333;
-  color: white;
+  background-color: var(--social-bg);
+  color: var(--text);
 }
 
 .navbar-links {
@@ -17,10 +17,10 @@
 }
 
 .navbar-links a {
-  color: white;
+  color: var(--accent-border);
   text-decoration: none;
 }
 
 .navbar-links a:hover {
-  color: #ff9900;
+  color: var(--accent);
 }
