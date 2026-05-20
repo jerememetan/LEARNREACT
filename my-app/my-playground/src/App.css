@@ -24,3 +24,36 @@
 .navbar-links a:hover {
   color: var(--accent);
 }
+
+.square {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  background-color: transparent;
+  border: 2px solid var(--accent);
+  color: var(--accent);
+  padding: 0;
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1;
+  vertical-align: middle;
+  -webkit-tap-highlight-color: transparent;
+  transition:
+    background-color 0.12s,
+    transform 0.06s,
+    box-shadow 0.12s;
+  cursor: pointer;
+  user-select: none;
+  box-sizing: border-box;
+  border-radius: 4px;
+}
+.square:active {
+  transform: translateY(1px) scale(0.98);
+  background-color: rgba(0, 0, 0, 0.03);
+}
+.square:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(0, 0, 0, 0.08); /* accessible custom focus ring */
+}
